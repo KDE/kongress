@@ -69,7 +69,7 @@
   <summary xml:lang="it">Applicazione di supporto per conferenze</summary>
   <summary xml:lang="ka">კონფერენციის პარტნიორი</summary>
   <summary xml:lang="ko">컨퍼런스 도우미</summary>
-  <summary xml:lang="lv">Konferenču kompanjons</summary>
+  <summary xml:lang="lv">Konferenču pavadonis</summary>
   <summary xml:lang="nl">Compagnon van conferentie</summary>
   <summary xml:lang="nn">Konferanse­assistent</summary>
   <summary xml:lang="pl">Program do spotkań</summary>
@@ -106,7 +106,7 @@
     <p xml:lang="it">Kongress è un'applicazione di supporto per le conferenze realizzata da KDE</p>
     <p xml:lang="ka">Kongress პარტნიორი აპლიკაცია კონფერენციებისთვის, KDE-სგან</p>
     <p xml:lang="ko">Kongress는 KDE에서 제작한 컨퍼런스 도우미 앱입니다</p>
-    <p xml:lang="lv">„Kongress“ ir KDE izstrādāts konferenču kompanjons</p>
+    <p xml:lang="lv">„Kongress“ ir KDE veidota konferenču pavadlietotne</p>
     <p xml:lang="nl">Kongress is de compagnon-toepassing voor conferenties, gemaakt door KDE</p>
     <p xml:lang="nn">Kongress er ein konferanse­assistent frå KDE</p>
     <p xml:lang="pa">ਕੌਂਗਰਸ ਕੇਡੀਈ ਵਲੋਂ ਕਨਫਰੰਸਾਂ ਲਈ ਬਣਾਈ ਗਈ ਸਹਾਇਕ ਐਪਲੀਕੇਸ਼ਨ</p>
@@ -281,6 +281,7 @@
           <li xml:lang="ia">Proprie manear de version sur Android</li>
           <li xml:lang="it">Gestione corretta delle versioni su Android</li>
           <li xml:lang="ka">გასწორდა ვერსიების დამუშავება Android-ზე</li>
+          <li xml:lang="lv">Pareiza versiju apstrāde „Android“</li>
           <li xml:lang="nl">Juist versiebeheer op Android</li>
           <li xml:lang="nn">Skikkeleg versjonshandsaming på Android</li>
           <li xml:lang="pt-BR">Gerenciamento adequado de versões no Android</li>
@@ -314,6 +315,7 @@
           <li xml:lang="ia">Assecura que message a exportar es sempre monstrate</li>
           <li xml:lang="it">Assicura che il messaggio di esportazione venga sempre visualizzato</li>
           <li xml:lang="ka">უზრუნველყოფილია ექსპორტის შეტყობინების ყოველთვის ჩვენება</li>
+          <li xml:lang="lv">Nodrošināts, ka eksporta ziņojums vienmēr tiek parādīts</li>
           <li xml:lang="nl">Zorg ervoor dat het exportbericht altijd wordt weergegeven</li>
           <li xml:lang="nn">Sikra at eksporteringsmelding alltid vert vist</li>
           <li xml:lang="pt-BR">Certifica-se de que a mensagem de exportação seja sempre exibida</li>
@@ -351,6 +353,7 @@
         <p xml:lang="ia">Melioramentos e traductiones</p>
         <p xml:lang="it">Miglioramenti e traduzioni</p>
         <p xml:lang="ka">გაუმჯობესებები და თარგმანები</p>
+        <p xml:lang="lv">Uzlabojumi un tulkojumi</p>
         <p xml:lang="nl">Verbeteringen en vertalingen</p>
         <p xml:lang="nn">Forbetringar og omsetjingar</p>
         <p xml:lang="pt-BR">Melhorias e traduções</p>
@@ -375,6 +378,7 @@
           <li xml:lang="ia">Construction de Streamline Android</li>
           <li xml:lang="it">Semplifica la compilazione su Android</li>
           <li xml:lang="ka">Android-ზე აგების პროცესის ოპტიმიზაცია</li>
+          <li xml:lang="lv">Racionalizēta „Android“ būvēšana</li>
           <li xml:lang="nl">Stroomlijn het Android-bouwsel</li>
           <li xml:lang="nn">Forbetra Android-byggjeprosess</li>
           <li xml:lang="pt-BR">Compilação Streamline para Android</li>
@@ -398,6 +402,7 @@
           <li xml:lang="ia">Actualisa traductiones</li>
           <li xml:lang="it">Traduzioni aggiornate</li>
           <li xml:lang="ka">თარგმანების განახლება</li>
+          <li xml:lang="lv">Atjaunināti tulkojumi</li>
           <li xml:lang="nl">Vertalingen bijwerken</li>
           <li xml:lang="nn">Oppdaterte omsetjingar</li>
           <li xml:lang="pt-BR">Atualização de traduções</li>
@@ -429,6 +434,7 @@
         <p xml:lang="it">Rilascio di Kongress 21.05</p>
         <p xml:lang="ka">ვერსია Kongress 21.05</p>
         <p xml:lang="ko">Kongress 21.05 릴리스</p>
+        <p xml:lang="lv">„Kongress“ 21.05 laidiens</p>
         <p xml:lang="nl">Kongress 21.05 uitgave</p>
         <p xml:lang="nn">Kongress 21.05-utgåve</p>
         <p xml:lang="pt-BR">Lançamento do Kongress 21.05</p>
@@ -453,6 +459,7 @@
           <li xml:lang="ia">Adde url de traciamento de faltas (bugtracking)</li>
           <li xml:lang="it">Aggiunge un URL per il tracciamento dei bug</li>
           <li xml:lang="ka">დაემატა Bugtracking-ის ბმული</li>
+          <li xml:lang="lv">Pievienots kļūdu izsekošanas URL</li>
           <li xml:lang="nl">URL van fouten volgen toevoegen</li>
           <li xml:lang="nn">Lagt til adresse for feilrapportar</li>
           <li xml:lang="pt-BR">Adicionado url de bugtracking</li>
@@ -476,6 +483,7 @@
           <li xml:lang="ia">Simplifica manifesto de flatpak</li>
           <li xml:lang="it">Semplifica il manifesto flatpak</li>
           <li xml:lang="ka">გამარტივდა flatpak-ის მანიფესტი</li>
+          <li xml:lang="lv">Vienkāršots „flatpak“ manifests</li>
           <li xml:lang="nl">Flatpak-manifest vereenvoudigen</li>
           <li xml:lang="nn">Forenkla Flatpak-manifestfil</li>
           <li xml:lang="pt-BR">Simplificação do manifesto do Flatpak</li>
@@ -499,6 +507,7 @@
           <li xml:lang="ia">Vide favoritos de Streamline</li>
           <li xml:lang="it">Semplifica la visualizzazione dei preferiti</li>
           <li xml:lang="ka">გამარტივდა რჩეულების ხედი</li>
+          <li xml:lang="lv">Racionalizēts izlases skats</li>
           <li xml:lang="nl">Stroomlijn de favorietenweergave</li>
           <li xml:lang="nn">Straumlinjeforma favorittvidinga</li>
           <li xml:lang="pt-BR">Visualização de Streamline favoritos</li>
@@ -522,6 +531,7 @@
           <li xml:lang="ia">Simplifica selection de conferentia</li>
           <li xml:lang="it">Semplifica la selezione della conferenza</li>
           <li xml:lang="ka">გამარტივდა კონფერენციის არჩევა</li>
+          <li xml:lang="lv">Vienkāršota konferences atlase</li>
           <li xml:lang="nl">De conferentieselectie vereenvoudigen</li>
           <li xml:lang="nn">Forenkla konferanseval</li>
           <li xml:lang="pt-BR">Simplificação de seleção de conferência</li>
@@ -545,6 +555,7 @@
           <li xml:lang="ia">Adde icone de substituto alpagina de Favoritos</li>
           <li xml:lang="it">Aggiunge un'icona segnaposto alla pagina Preferiti</li>
           <li xml:lang="ka">დაემატა ადგილმჭერი ხატულა რჩეულების გვერდზე</li>
+          <li xml:lang="lv">Izlases lapai pievienota vietturikona</li>
           <li xml:lang="nl">Een plaatshouder-pictogram toevoegen aan de pagina Favorieten</li>
           <li xml:lang="nn">Lagt til plasshaldarikon på favorittsida</li>
           <li xml:lang="pt-BR">Adição de ícone de espaço reservado à página de Favoritos</li>
@@ -568,6 +579,7 @@
           <li xml:lang="ia">Offere exportation de favoritos</li>
           <li xml:lang="it">Offre l'esportazione dei preferiti</li>
           <li xml:lang="ka">რჩეულების გატანის შეთავაზება</li>
+          <li xml:lang="lv">Piedāvāts izlases eksports</li>
           <li xml:lang="nl">Bied exporteren van favorieten aan</li>
           <li xml:lang="nn">Støtte for eksport av favorittar</li>
           <li xml:lang="pt-BR">Oferecer exportação de favoritos</li>
@@ -591,6 +603,7 @@
           <li xml:lang="ia">Adde nomine generic</li>
           <li xml:lang="it">Aggiunge un nome generico</li>
           <li xml:lang="ka">დაემატა ზოგადი სახელი</li>
+          <li xml:lang="lv">Pievienots vispārīgais nosaukums</li>
           <li xml:lang="nl">Generieke naam toevoegen</li>
           <li xml:lang="nn">Lagt til generisk programnamn</li>
           <li xml:lang="pt-BR">Adição de nome genérico</li>
@@ -614,6 +627,7 @@
           <li xml:lang="ia">Remove functiones de cmake non necessari</li>
           <li xml:lang="it">Rimuove le funzioni cmake non necessarie</li>
           <li xml:lang="ka">წაიშალა cmake-ის არასაჭირო ფუნქციები</li>
+          <li xml:lang="lv">Noņemtas nevajadzīgas „cmake“ funkcijas</li>
           <li xml:lang="nl">Verwijder onnodige functie cmake</li>
           <li xml:lang="nn">Fjerna unødvendige cmake-funksjonar</li>
           <li xml:lang="pt-BR">Remoção de funções do functions desnecessárias</li>
@@ -643,6 +657,7 @@
         <p xml:lang="it">Rilascio di correzione bug di Kongress</p>
         <p xml:lang="ka">Kongress-ის შეცდომების გასწორების ვერსია</p>
         <p xml:lang="ko">Kongress 버그 수정 릴리스</p>
+        <p xml:lang="lv">„Kongress“ kļūdu labojumu laidiens</p>
         <p xml:lang="nl">Kongress uitgave met reparaties van bugs</p>
         <p xml:lang="nn">Kongress-feilrettingsutgåve</p>
         <p xml:lang="pt-BR">Lançamento de correção de bugs do Kongress</p>
@@ -667,6 +682,7 @@
           <li xml:lang="ia">Corrige le monstrar de tempore de discurso sur  notificationes</li>
           <li xml:lang="it">Corregge la visualizzazione del tempo di conversazione nelle notifiche</li>
           <li xml:lang="ka">გასწორდა საუბრის დროის ჩვენება გაფრთხილებებზე</li>
+          <li xml:lang="lv">Izlabota prezentācijas laika attēlošana paziņojumos</li>
           <li xml:lang="nl">Correctie van de weergave van de gesprekstijd in meldingen</li>
           <li xml:lang="nn">Retta vising av taletid i varslingar</li>
           <li xml:lang="pt-BR">Correção do problema na exibição do tempo de conversação nas notificações</li>
@@ -690,6 +706,7 @@
           <li xml:lang="ia">Preveni kongressac ab fracassar</li>
           <li xml:lang="it">Impedisce l'arresto anomale di kongressac</li>
           <li xml:lang="ka">გასწორდა kongressac-ის ავარიულად დასრულება</li>
+          <li xml:lang="lv">Novērsta „kongressac“ avarēšana</li>
           <li xml:lang="nl">Voorkom dat kongressac vastloopt</li>
           <li xml:lang="nn">Hindra kongressac frå å krasja</li>
           <li xml:lang="pt-BR">Evita que o kongressac trave</li>
@@ -713,6 +730,7 @@
           <li xml:lang="ia">Corrige regruppar de discursos in dies de conferentias</li>
           <li xml:lang="it">Corregge il raggruppamento degli interventi in giorni di conferenza</li>
           <li xml:lang="ka">გასწორდა საუბრების დაჯგუფება კონფერენციის დღეებში</li>
+          <li xml:lang="lv">Izlabota prezentāciju grupēšana pa konferences dienām</li>
           <li xml:lang="nl">De groepering van de presentaties per conferentiedag gerepareerd</li>
           <li xml:lang="nn">Retta gruppering av presentasjonar under konferansedagar</li>
           <li xml:lang="pt-BR">Correção do agrupamento de tarefas por dias de conferência</li>
@@ -736,6 +754,7 @@
           <li xml:lang="ia">Corrige tempores de planification de alarma</li>
           <li xml:lang="it">Corregge gli orari di programmazione degli allarmi</li>
           <li xml:lang="ka">გასწორდა განგაშის დაგეგმვის დროები</li>
+          <li xml:lang="lv">Izlaboti atgādinājumu grafika laiki</li>
           <li xml:lang="nl">Herstel de alarmschematijden</li>
           <li xml:lang="nn">Retta feil med tidspunkt i alarm-planlegging</li>
           <li xml:lang="pt-BR">Correção de horários agendados do alarme</li>
@@ -759,6 +778,7 @@
           <li xml:lang="ia">Preveni que entratas de conferentia duplicate es monstrate</li>
           <li xml:lang="it">Impedisce la visualizzazione di voci di conferenza duplicate</li>
           <li xml:lang="ka">გამეორებული კონფერენციის ელემენტების არჩვენება</li>
+          <li xml:lang="lv">Novērsta konferenču ierakstu dublikātu attēlošana</li>
           <li xml:lang="nl">Voorkom dat dubbele conferentie-inzendingen worden getoond</li>
           <li xml:lang="nn">Hindra dupliserte konferanse­oppføringar frå å verta viste</li>
           <li xml:lang="pt-BR">Impede a exibição de entradas duplicadas na conferência</li>
@@ -782,6 +802,7 @@
           <li xml:lang="ia">Non monstra eventos generic de calendario de multe dies sur le planificationes quotidian</li>
           <li xml:lang="it">Non visualizza eventi generici del calendario multi-giorno nelle pianificazioni giornaliere</li>
           <li xml:lang="ka">დღიურ გეგმებზე არ გამოჩნდება ჩვეულებრივი, მრავალდღიანი კალენდრის მოვლენები</li>
+          <li xml:lang="lv">Dienas grafikos netiek rādīti vispārīgi, vairākdienu kalendāra notikumi</li>
           <li xml:lang="nl">Toon geen algemene, meerdaagse agenda-evenementen in de dagplanning</li>
           <li xml:lang="nn">Ikkje vis generiske fleirdagskalender­hendingar i dagvising</li>
           <li xml:lang="pt-BR">Não exibe eventos genéricos de vários dias no calendário diário</li>
@@ -805,6 +826,7 @@
           <li xml:lang="ia">Corrige confiigurationes de traduction</li>
           <li xml:lang="it">Corregge le configurazioni di traduzione</li>
           <li xml:lang="ka">გასწორდა თარგმანის კონფიგურაციები</li>
+          <li xml:lang="lv">Izlabotas tulkojumu konfigurācijas</li>
           <li xml:lang="nl">Vertaalconfiguraties repareren</li>
           <li xml:lang="nn">Retta omsetjingsoppsett</li>
           <li xml:lang="pt-BR">Correção das configurações de tradução</li>
@@ -833,6 +855,7 @@
         <p xml:lang="ia">Prime version official de Kongress</p>
         <p xml:lang="it">Prima uscita ufficiale di Kongress</p>
         <p xml:lang="ka">Kongress-ის პირველი ოფიციალური ვერსია</p>
+        <p xml:lang="lv">„Kongress“ pirmais oficiālais laidiens</p>
         <p xml:lang="nl">Eerste officiële persbericht van Kongress</p>
         <p xml:lang="nn">Første offisielle Kongress-utgåve</p>
         <p xml:lang="pt-BR">Primeiro lançamento oficial do Kongress</p>
@@ -857,6 +880,7 @@
           <li xml:lang="ia">Monstra le planification de un collection de conferentias</li>
           <li xml:lang="it">Visualizza il programma di una raccolta di conferenze</li>
           <li xml:lang="ka">კონფერენციების კოლექციის გეგმის ჩვენება</li>
+          <li xml:lang="lv">Parāda konferenču kolekcijas grafiku</li>
           <li xml:lang="nl">Toon het programma van een reeks conferenties</li>
           <li xml:lang="nn">Vis timeplan for ei samling kongressar</li>
           <li xml:lang="pt-BR">Exibir a programação de um conjunto de conferências</li>
@@ -880,6 +904,7 @@
           <li xml:lang="ia">Monstra le planification del discursos per die de conferentia</li>
           <li xml:lang="it">Mostra il programma degli interventi per giorno della conferenza</li>
           <li xml:lang="ka">გამოსვლების გეგმის ჩვენება კონფერენციის დღის მიხედვით</li>
+          <li xml:lang="lv">Parāda prezentāciju grafiku pa konferences dienām</li>
           <li xml:lang="nl">Toon het programma van de lezingen per conferentiedag</li>
           <li xml:lang="nn">Vis timeplan med presentasjonar grupperte i dagar</li>
           <li xml:lang="pt-BR">Exibir a programação das palestras por dia da conferência</li>
@@ -903,6 +928,7 @@
           <li xml:lang="ia">Gere un lista de discursos favorite</li>
           <li xml:lang="it">Gestisce un elenco di discussioni preferite</li>
           <li xml:lang="ka">რჩეული გამოსვლების სიის მართვა</li>
+          <li xml:lang="lv">Pārvalda izlases prezentāciju sarakstu</li>
           <li xml:lang="nl">Beheer een lijst met favoriete lezingen</li>
           <li xml:lang="nn">Organiser oversikt over favorittpresentasjonar</li>
           <li xml:lang="pt-BR">Gerenciar uma lista de palestras favoritas</li>
@@ -926,6 +952,7 @@
           <li xml:lang="ia">Notifica le usator ante que le discurso starta (solmente sur KDE Plasma)</li>
           <li xml:lang="it">Avvisa l'utente prima che inizi la discussione (solo su KDE Plasma)</li>
           <li xml:lang="ka">მომხმარებლის გაფრთხილება გამოსვლის დაწყებამდე (მუშაობს, მხოლოდ, KDE Plasma-ზე)</li>
+          <li xml:lang="lv">Paziņo lietotājam pirms prezentācijas sākuma (tikai „KDE Plasma“)</li>
           <li xml:lang="nl">Stel de gebruiker op de hoogte voordat het gesprek begint (alleen in KDE Plasma)</li>
           <li xml:lang="nn">Varsla brukaren før kvar presentasjon tek til (berre på KDE Plasma)</li>
           <li xml:lang="pt-BR">Notificar o usuário antes do início da conversa (somente no KDE Plasma)</li>
