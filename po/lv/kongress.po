@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kongress package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kongress\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-01 00:50+0000\n"
-"PO-Revision-Date: 2025-01-20 15:23+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -36,23 +37,23 @@ msgstr "Nevar saglabāt kalendāra datni. Eksports neizdevās."
 #: calendarcontroller.cpp:307
 #, kde-format
 msgid "Export completed successfully"
-msgstr "Eksports veiksmīgs"
+msgstr "Eksports veiksmīgi pabeigts"
 
 #: conferencemodel.cpp:62
 #, kde-format
 msgid "Past"
-msgstr "Bijušās"
+msgstr "Pagājušās"
 
 #: conferencemodel.cpp:63
 #, kde-format
 msgid "Upcoming"
-msgstr "Nākotnes"
+msgstr "Gaidāmās"
 
 #: contents/ui/CalendarSelectionDialog.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Select Calendar"
-msgstr ""
+msgstr "Atlasīt kalendāru"
 
 #: contents/ui/Conferences.qml:15
 #, kde-format
@@ -62,7 +63,7 @@ msgstr "Konferences"
 #: contents/ui/Conferences.qml:24
 #, kde-format
 msgid "No conference found"
-msgstr "Konferences nav atrastas"
+msgstr "Nav atrasta neviena konference"
 
 #: contents/ui/Conferences.qml:27
 #, kde-format
@@ -84,39 +85,37 @@ msgstr ", "
 #: contents/ui/EventInfo.qml:120
 #, kde-format
 msgid "Web Page"
-msgstr "Tīmekļa vietne"
+msgstr "Tīmekļa lapa"
 
 #: contents/ui/EventInfo.qml:132
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Delete from Favorites"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove from Favorites"
-msgstr "Dzēst no iecienītajām"
+msgstr "Noņemt no izlases"
 
 #: contents/ui/EventInfo.qml:132
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to Favorites"
-msgstr "Pievienot iecienītajām"
+msgstr "Pievienot izlasei"
 
 #: contents/ui/EventInfo.qml:153
 #, kde-format
 msgctxt "@info:status"
 msgid "Talk removed from favorites."
-msgstr "Prezentācija ir noņemta no iecienītajām."
+msgstr "Prezentācija ir noņemta no izlases."
 
 #: contents/ui/EventInfo.qml:153
 #, kde-format
 msgctxt "@info:status"
 msgid "Unable to remove talk from favorites."
-msgstr "Neizdodas prezentāciju noņemt no iecienītajām."
+msgstr "Neizdevās noņemt prezentāciju no izlases."
 
 #: contents/ui/EventInfo.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to calendar…"
-msgstr ""
+msgstr "Pievienot kalendāram…"
 
 #: contents/ui/FavoritesView.qml:27
 #, kde-format
@@ -131,20 +130,20 @@ msgstr "Atvērt mapi"
 #: contents/ui/FavoritesView.qml:89
 #, kde-format
 msgid "No favorite talks found for %1"
-msgstr "„%1“ nav atrastas atzīmētas prezentācijas"
+msgstr "„%1“ nav atrastas izlases prezentācijas"
 
 #: contents/ui/FavoritesView.qml:89
 #, kde-format
 msgid "No favorite talks found"
-msgstr "Nav atrastas atzīmētas prezentācijas"
+msgstr "Nav atrastas izlases prezentācijas"
 
 #: contents/ui/FavoritesView.qml:185
 #, kde-format
 msgid "Overlaps with another talk"
 msgid_plural "Overlaps with %1 other talks"
-msgstr[0] "Pārklājas ar %1 citu runu"
-msgstr[1] "Pārklājas ar %1 citām runām"
-msgstr[2] "Pārklājas ar %1 citām runām"
+msgstr[0] "Pārklājas ar %1 citu prezentāciju"
+msgstr[1] "Pārklājas ar %1 citām prezentācijām"
+msgstr[2] "Pārklājas ar %1 citām prezentācijām"
 
 #: contents/ui/GlobalDrawer.qml:57
 #, kde-format
@@ -175,7 +174,7 @@ msgstr "Karte"
 #: contents/ui/Main.qml:74
 #, kde-format
 msgid "Favorites"
-msgstr "Atzīmētās"
+msgstr "Izlase"
 
 #: contents/ui/GlobalDrawer.qml:145
 #, kde-format
@@ -221,12 +220,12 @@ msgstr "%1. stāvs"
 #: contents/ui/IndoorMapView.qml:40
 #, kde-format
 msgid "Find Room"
-msgstr "Atrast telpu"
+msgstr "Meklēt telpu"
 
 #: contents/ui/IndoorMapView.qml:46
 #, kde-format
 msgid "Find Amenity"
-msgstr "Atrast ērtības"
+msgstr "Meklēt ērtības"
 
 #: contents/ui/IndoorMapView.qml:52 contents/ui/MapView.qml:31
 #, kde-format
@@ -266,7 +265,7 @@ msgstr "Izskats"
 #: contents/ui/SettingsView.qml:26
 #, kde-format
 msgid "Use local timezone"
-msgstr "Lietot ierīces laika joslu"
+msgstr "Lietot vietējo laika joslu"
 
 #: contents/ui/SettingsView.qml:33
 #, kde-format
@@ -281,7 +280,7 @@ msgstr "Jūsu platforma paziņojumus neatbalsta"
 #: contents/ui/SettingsView.qml:48
 #, kde-format
 msgid "Add reminder to favorite talks"
-msgstr "Pievienot atgādinājumus atzīmētajām runām"
+msgstr "Pievienot atgādinājumus izlases prezentācijām"
 
 #: contents/ui/SettingsView.qml:55
 #, kde-format
@@ -296,7 +295,7 @@ msgstr "Kļūda, veidojot notikumu"
 #: eventcontroller.cpp:80
 #, kde-format
 msgid "Already in favorites"
-msgstr "Jau atzīmēta"
+msgstr "Jau ir izlasē"
 
 #: eventcontroller.cpp:136
 #, kde-format
@@ -304,13 +303,13 @@ msgid ""
 "Talk added to favorites, but it overlaps with existing ones:\n"
 "%1"
 msgstr ""
-"Prezentācija ir atzīmēta, bet tā pārklājas ar jau pievienotu:\n"
+"Prezentācija pievienota izlasei, bet tā pārklājas ar jau esošām:\n"
 "%1"
 
 #: eventcontroller.cpp:137
 #, kde-format
 msgid "Talk added to favorites"
-msgstr "Prezentācija ir atzīmēta"
+msgstr "Prezentācija pievienota izlasei"
 
 #: main.cpp:68
 #, kde-format
@@ -320,7 +319,7 @@ msgstr "Kongress"
 #: main.cpp:70
 #, kde-format
 msgid "KDE Conference Companion"
-msgstr "KDE konferenču kompanjons"
+msgstr "KDE konferenču pavadonis"
 
 #: main.cpp:72
 #, kde-format
