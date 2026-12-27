@@ -722,6 +722,7 @@
           <li xml:lang="sv">Rätta gruppering av föredrag till konferensdagar</li>
           <li xml:lang="tr">Konuşmaların konferans günlerine göre gruplandırılmasını düzelt</li>
           <li xml:lang="uk">Виправлено групування доповідей за днями конференції</li>
+          <li xml:lang="zh-CN">修复将演讲分组到会议日期的问题</li>
           <li xml:lang="zh-TW">修正將演講依研討會日期群組化的功能</li>
           <li>Fix alarm schedule times</li>
           <li xml:lang="ar">إصلاح أوقات جدول التنبيه</li>
@@ -768,6 +769,7 @@
           <li xml:lang="sv">Förhindra att duplicerade konferensposter visas</li>
           <li xml:lang="tr">Prevent duplicate conference entries from being displayed</li>
           <li xml:lang="uk">Реалізовано запобігання показу дубльованих записів конференцій</li>
+          <li xml:lang="zh-CN">防止显示重复的会议条目</li>
           <li xml:lang="zh-TW">避免顯示重複的研討會項目</li>
           <li>Do not display generic, multi-day calendar events on the daily schedules</li>
           <li xml:lang="ar">عدم عرض أحداث التقويم العامة المتعددة الأيام في الجداول اليومية</li>
